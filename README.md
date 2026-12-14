@@ -18,7 +18,7 @@ Análise epidemiológica e territorial das notificações de **violência interp
 violencia-mulher-pr/
 ├── dados/
 │   ├── bronze/            # dados como recebidos (recorte PR) — NÃO versionado
-│   │   └── originais/     # coloque aqui os arquivos baixados (ver abaixo)
+│   │   └── originais/     # dados brutos
 │   ├── silver/            # dados limpos, decodificados e sinalizados — NÃO versionado
 │   └── gold/              # tabelas agregadas prontas para gráficos e relatório (versionado)
 ├── scripts/
